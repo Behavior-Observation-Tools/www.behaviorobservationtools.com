@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buy BOSS for Web - Behavior Observation: BOSS</title>
+    <meta
+      name="description"
+      content="Buy BOSS for web, the edition of BOSS that runs in your browser."
+    />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" type="image/png" href="/src/assets/img/icon.png" />
+    <script src="/src/scripts/buy.ts" type="module"></script>
+  </head>
+  <body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-white">
+    <nav
+      aria-label="Site"
+      class="bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-700"
+    >
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 flex justify-between items-center h-16">
+        <a
+          href="./index.html"
+          class="flex items-center space-x-2 font-display font-bold text-xl text-primary-600 dark:text-primary-400"
+        >
+          <img src="/src/assets/img/icon.png" alt="" class="w-8 h-8" />
+          <span>BOSS</span>
+        </a>
+        <button
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          class="p-3 rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors"
+        >
+          <svg
+            class="w-5 h-5 dark:hidden"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+            aria-hidden="true"
+          >
+            <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+          </svg>
+          <svg
+            class="w-5 h-5 hidden dark:block"
+            fill="currentColor"
+            viewBox="0 0 20 20"
+            aria-hidden="true"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z"
+              clip-rule="evenodd"
+            ></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 py-10 md:py-16">
+      <h1 class="text-4xl md:text-5xl font-display font-bold mb-4">Buy BOSS for Web</h1>
+      <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mb-8">
+        A separate edition of BOSS that runs in your browser, for observing from a laptop or
+        Chromebook.
+      </p>
+      <!-- not-on-sale -->
+      <div class="bg-white dark:bg-gray-800 rounded-2xl p-6 md:p-8 shadow-lg">
+        <p class="text-2xl font-bold mb-6">BOSS for web is not on sale yet.</p>
+        <a
+          href="%APP%"
+          class="inline-flex items-center justify-center min-h-12 w-full px-6 py-3 border-2 border-primary-600 dark:border-primary-400 text-primary-700 dark:text-primary-300 font-semibold rounded-xl hover:bg-primary-50 dark:hover:bg-gray-700 transition-colors sm:w-auto"
+          >Back to BOSS</a
+        >
+      </div>
+      <!-- /not-on-sale -->
+      <!-- on-sale -->
+      <div class="bg-white dark:bg-gray-800 rounded-2xl p-6 md:p-8 shadow-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+          <section aria-labelledby="price">
+            <h2 id="price" class="text-2xl font-bold mb-4">Price</h2>
+            <p class="text-4xl font-display font-bold">%PRICE% USD</p>
+            <p class="mt-2 text-gray-600 dark:text-gray-300">before tax, paid once</p>
+            <p class="mt-4 mb-6 text-gray-600 dark:text-gray-300">
+              If you already tried to pay, check your email for a receipt first.
+            </p>
+            <p id="needs-script" class="needs-script">
+              Paying needs JavaScript. Turn it on for this site, or email
+              <a
+                href="mailto:support@behaviorobservationtools.com"
+                class="font-semibold text-primary-700 dark:text-primary-300 underline underline-offset-4 break-words"
+                >support@<wbr />behaviorobservationtools.com</a
+              >.
+            </p>
+            <button
+              id="pay"
+              hidden
+              class="min-h-12 w-full px-6 py-3 bg-primary-600 hover:bg-primary-700 aria-disabled:bg-gray-600 text-white font-semibold rounded-xl transition-colors"
+            >
+              Continue to payment
+            </button>
+            <p id="payment-status" role="status" class="font-semibold [&:not(:empty)]:mt-3"></p>
+            <a
+              id="back"
+              href="%APP%"
+              class="inline-flex items-center justify-center min-h-12 w-full px-6 py-3 border-2 border-primary-600 dark:border-primary-400 text-primary-700 dark:text-primary-300 font-semibold rounded-xl hover:bg-primary-50 dark:hover:bg-gray-700 transition-colors mt-3"
+              >Back to BOSS</a
+            >
+            <p class="mt-6 text-gray-600 dark:text-gray-300">
+              Paddle sells BOSS for web and takes the payment. After you pay, BOSS opens. Sign in
+              there with the email you paid with.
+            </p>
+            <p class="mt-4 text-gray-600 dark:text-gray-300">
+              Already bought it? Go back to BOSS and sign in. Paying again buys a second license.
+            </p>
+          </section>
+          <section aria-labelledby="includes">
+            <h2 id="includes" class="text-2xl font-bold mb-4">What the Purchase Includes</h2>
+            <ul class="space-y-3 text-gray-600 dark:text-gray-300">
+              <li class="flex gap-3">
+                <svg
+                  class="w-6 h-6 shrink-0 text-primary-600 dark:text-primary-400"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                <span>One web license, for up to five active browser profiles at a time</span>
+              </li>
+              <li class="flex gap-3">
+                <svg
+                  class="w-6 h-6 shrink-0 text-primary-600 dark:text-primary-400"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                <span>Client and peer observations, with notes, charts and reports</span>
+              </li>
+              <li class="flex gap-3">
+                <svg
+                  class="w-6 h-6 shrink-0 text-primary-600 dark:text-primary-400"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                <span>Reports to print or save as PDF, and data to download as CSV</span>
+              </li>
+              <li class="flex gap-3">
+                <svg
+                  class="w-6 h-6 shrink-0 text-primary-600 dark:text-primary-400"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                <span
+                  >Offline recording and exporting, after you install BOSS for web and sign in</span
+                >
+              </li>
+            </ul>
+            <p class="mt-6 text-gray-600 dark:text-gray-300">
+              Connect to the internet regularly so BOSS can renew access.
+            </p>
+            <p class="mt-4 text-gray-600 dark:text-gray-300">
+              Observations stay in the browser where you record them unless you export them. BOSS
+              does not sync or back them up, and the browser can clear them, so export records you
+              need to keep.
+            </p>
+            <p class="mt-4 text-gray-600 dark:text-gray-300">
+              Mobile and web purchases are separate.
+            </p>
+          </section>
+        </div>
+      </div>
+      <!-- /on-sale -->
+      <ul class="mt-8 flex flex-wrap gap-x-8 gap-y-2">
+        <li>
+          <a
+            href="./terms.html#web-refunds"
+            class="font-semibold text-primary-700 dark:text-primary-300 underline underline-offset-4 inline-block py-2"
+            >Refund policy</a
+          >
+        </li>
+        <li>
+          <a
+            href="./terms.html#web-purchase"
+            class="font-semibold text-primary-700 dark:text-primary-300 underline underline-offset-4 inline-block py-2"
+            >Purchase terms</a
+          >
+        </li>
+        <li>
+          <a
+            href="./privacy.html"
+            class="font-semibold text-primary-700 dark:text-primary-300 underline underline-offset-4 inline-block py-2"
+            >Privacy policy</a
+          >
+        </li>
+        <li>
+          <a
+            href="./contact.html"
+            class="font-semibold text-primary-700 dark:text-primary-300 underline underline-offset-4 inline-block py-2"
+            >Contact</a
+          >
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>
